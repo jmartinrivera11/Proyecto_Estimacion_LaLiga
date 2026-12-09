@@ -1,0 +1,21 @@
+equipo,origen,partidos_jugados,P_campeon,EE_monte_carlo,puntos_esperados,puntos_p5,puntos_p50,puntos_p95
+Barcelona,historia,10,0.69295,0.00146,90.56,81.0,91.0,100.0
+Real Madrid,historia,10,0.25819,0.00138,85.18,75.0,85.0,95.0
+Ath Madrid,historia,10,0.04858,0.00068,78.09,67.0,78.0,88.0
+Betis,historia,10,0.00021,5e-05,64.22,53.0,64.0,75.0
+Villarreal,historia,10,4e-05,2e-05,59.71,49.0,60.0,71.0
+Sociedad,historia,10,3e-05,2e-05,58.99,48.0,59.0,70.0
+Alaves,historia,10,0.0,0.0,44.11,34.0,44.0,55.0
+Ath Bilbao,historia,9,0.0,0.0,55.47,45.0,55.0,66.0
+Espanol,historia,10,0.0,0.0,40.6,30.0,41.0,51.0
+Celta,historia,10,0.0,0.0,48.85,38.0,49.0,60.0
+Deportivo de La Coruña,referencia+datos,10,0.0,0.0,41.62,31.0,42.0,52.0
+Elche,historia,10,0.0,0.0,43.95,33.0,44.0,55.0
+Málaga CF,referencia+datos,10,0.0,0.0,31.54,22.0,31.0,42.0
+Levante,historia,10,0.0,0.0,43.75,33.0,44.0,54.0
+Getafe,historia,10,0.0,0.0,40.33,30.0,40.0,51.0
+Osasuna,historia,10,0.0,0.0,43.34,33.0,43.0,54.0
+Sevilla,historia,10,0.0,0.0,53.93,43.0,54.0,65.0
+Racing de Santander,referencia+datos,10,0.0,0.0,38.87,29.0,39.0,49.0
+Valencia,historia,10,0.0,0.0,40.19,30.0,40.0,51.0
+Vallecano,historia,9,0.0,0.0,43.31,33.0,43.0,54.0

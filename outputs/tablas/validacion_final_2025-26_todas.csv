@@ -1,0 +1,5 @@
+temporada,semivida,n_partidos,sin_historia,brier_modelo,brier_referencia,mae_puntos_modelo,mae_puntos_referencia,rmse_puntos_modelo,rmse_puntos_referencia
+2025-2026,365,380,Oviedo,0.58101,0.63332,5.997,11.974,7.546,15.818
+2025-2026,730,380,Oviedo,0.5815,0.63306,6.477,11.966,7.824,15.818
+2025-2026,1095,380,Oviedo,0.58213,0.63306,6.634,11.962,7.955,15.819
+2025-2026,sin_ponderar,380,Oviedo,0.58418,0.6332,6.942,11.954,8.278,15.819

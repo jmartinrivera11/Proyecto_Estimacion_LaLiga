@@ -1,0 +1,10 @@
+,0
+n_sim,100000
+semilla,202627
+nu_ponderado,1.3227
+delta_logL_vs_poisson,13.52
+nu_sin_ponderar,1.2382
+delta_logL_sin_ponderar,18.7
+n_observaciones,4758
+error_max_media,1.15e-06
+K_soporte,60

@@ -1,0 +1,60 @@
+Controles: {'partidos': 2379, 'registros_equipo': 4758, 'primer_gol_sin_goles': 175, 'primer_gol_caso_aparte': 0, 'goles_en_minutos_coinciden': True}
+
+Temporadas:
+ temporada  partidos  goles_totales  goles_por_partido  goles_local_media  goles_visitante_media  pct_victoria_local  pct_empate  pct_victoria_visitante  tiros_local_media  tiros_visitante_media  tiros_puerta_local_media  tiros_puerta_visitante_media  corners_total_media  faltas_total_media  amarillas_total_media  rojas_total_media
+2020-2021       380            953              2.508              1.368                  1.139                41.6        28.7                    29.7              11.42                   9.93                      3.98                          3.43                 8.74               26.49                   4.46              0.200
+2021-2022       380            951              2.503              1.421                  1.082                43.4        29.2                    27.4              13.03                  10.52                      4.39                          3.56                 9.42               26.44                   5.14              0.232
+2022-2023       380            955              2.513              1.455                  1.058                47.9        23.4                    28.7              13.94                  10.68                      4.83                          3.57                 9.53               25.89                   5.02              0.355
+2023-2024       380           1005              2.645              1.484                  1.161                43.9        28.2                    27.9              13.86                  10.60                      4.92                          3.70                 9.37               25.86                   4.77              0.229
+2024-2025       380            995              2.618              1.453                  1.166                44.5        25.5                    30.0              13.12                  10.57                      4.58                          3.55                 9.52               24.73                   4.48              0.205
+2025-2026       380           1024              2.695              1.574                  1.121                48.9        24.5                    26.6              13.90                  11.08                      4.92                          3.75                 9.67               25.16                   4.41              0.271
+2026-2027        99            298              3.010              1.697                  1.313                44.4        27.3                    28.3              14.85                  12.20                      5.29                          4.13                 9.73               24.58                   4.38              0.283
+2020-2026      2280           5883              2.580              1.459                  1.121                45.0        26.6                    28.4              13.21                  10.56                      4.60                          3.59                 9.37               25.76                   4.71              0.249
+
+Correlación tiros-goles:
+ temporada     variable  registros  partidos  pearson_r  IC95_inf  IC95_sup  spearman_rho
+2020-2021        tiros        760       380     0.2499    0.1870    0.3128        0.2633
+2020-2021 tiros_puerta        760       380     0.5631    0.5046    0.6169        0.5432
+2021-2022        tiros        760       380     0.2730    0.2019    0.3431        0.2370
+2021-2022 tiros_puerta        760       380     0.6153    0.5582    0.6653        0.5641
+2022-2023        tiros        760       380     0.3178    0.2435    0.3865        0.2894
+2022-2023 tiros_puerta        760       380     0.5769    0.5261    0.6276        0.5542
+2023-2024        tiros        760       380     0.2470    0.1814    0.3125        0.2194
+2023-2024 tiros_puerta        760       380     0.5603    0.5043    0.6088        0.5481
+2024-2025        tiros        760       380     0.3078    0.2344    0.3776        0.2752
+2024-2025 tiros_puerta        760       380     0.5873    0.5246    0.6397        0.5449
+2025-2026        tiros        760       380     0.2805    0.2123    0.3472        0.2571
+2025-2026 tiros_puerta        760       380     0.5112    0.4552    0.5591        0.5006
+2026-2027        tiros        198        99     0.4350    0.3060    0.5449        0.4166
+2026-2027 tiros_puerta        198        99     0.6221    0.5382    0.6988        0.6139
+2020-2026        tiros       4560      2280     0.2792    0.2511    0.3056        0.2554
+2020-2026 tiros_puerta       4560      2280     0.5684    0.5453    0.5895        0.5424
+
+Goles según tiros a puerta:
+ tramo_tiros_puerta  registros  goles_media
+               0-2       1247        0.546
+               3-4       1584        1.132
+               5-6       1036        1.651
+                7+        693        2.452
+
+Tramos:
+      lado tramo  goles  goles_por_partido  pct_del_total_de_goles
+    local  1-15    349             0.1837                    7.08
+    local 16-30    394             0.2074                    7.99
+    local 31-45    447             0.2353                    9.07
+    local 46-60    518             0.2726                   10.51
+    local 61-75    439             0.2311                    8.90
+    local 76-90    442             0.2326                    8.97
+    local   90+    218             0.1147                    4.42
+visitante  1-15    283             0.1489                    5.74
+visitante 16-30    269             0.1416                    5.46
+visitante 31-45    293             0.1542                    5.94
+visitante 46-60    393             0.2068                    7.97
+visitante 61-75    362             0.1905                    7.34
+visitante 76-90    346             0.1821                    7.02
+visitante   90+    177             0.0932                    3.59
+
+Primer gol (liga, total):
+     equipo condicion  evento    n  pct_victoria  pct_empate  pct_derrota
+TOTAL_LIGA     total   marco 1764          68.2        20.5         11.3
+TOTAL_LIGA     total recibio 1764          11.3        20.5         68.2

@@ -1,0 +1,5 @@
+temporada,semivida,n_partidos,sin_historia,brier_modelo,brier_referencia,mae_puntos_modelo,mae_puntos_referencia,rmse_puntos_modelo,rmse_puntos_referencia
+2024-2025,365,380,Leganes,0.59024,0.64727,7.664,13.768,10.115,17.445
+2024-2025,730,380,Leganes,0.58895,0.64721,7.811,13.759,10.001,17.445
+2024-2025,1095,380,Leganes,0.58895,0.6472,7.878,13.756,9.997,17.445
+2024-2025,sin_ponderar,380,Leganes,0.5897,0.64717,8.034,13.75,10.057,17.446

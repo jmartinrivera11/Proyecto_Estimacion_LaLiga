@@ -1,0 +1,22 @@
+Reajustes: 2000 | reintentos por tasa no finita: 0 | 720s
+Simulados 20/200 | 946s
+Simulados 40/200 | 1256s
+Simulados 60/200 | 1460s
+Simulados 80/200 | 1671s
+Simulados 100/200 | 1974s
+Simulados 120/200 | 2206s
+Simulados 140/200 | 2407s
+Simulados 160/200 | 2611s
+Simulados 180/200 | 2762s
+Simulados 200/200 | 2851s
+     equipo  P_campeon_media  P_campeon_p2_5  P_campeon_p97_5  sd_parametros_pp  sd_monte_carlo_pp  P_descenso_media  P_descenso_p2_5  P_descenso_p97_5  puntos_media  puntos_p2_5  puntos_p97_5
+  Barcelona          0.67677         0.43417          0.87724            12.017              0.320            0.0000           0.0000            0.0000         90.24        86.40         93.97
+Real Madrid          0.26885         0.10482          0.48251            10.128              0.305            0.0000           0.0000            0.0000         84.98        81.53         87.99
+ Ath Madrid          0.05380         0.01223          0.12910             3.391              0.158            0.0000           0.0000            0.0000         77.80        73.64         81.50
+      Betis          0.00045         0.00000          0.00155             0.041              0.015            0.0001           0.0000            0.0004         64.32        60.21         68.56
+   Sociedad          0.00007         0.00000          0.00035             0.009              0.006            0.0007           0.0000            0.0026         59.13        55.33         62.83
+ Villarreal          0.00005         0.00000          0.00030             0.005              0.005            0.0007           0.0000            0.0025         59.36        56.51         62.85
+ Ath Bilbao          0.00001         0.00000          0.00005             0.001              0.002            0.0042           0.0005            0.0135         55.31        51.74         58.70
+     Alaves          0.00000         0.00000          0.00000             0.000              0.000            0.1347           0.0353            0.2754         43.95        40.18         48.39
+
+Metadatos: {'n_reajustes': 2000, 'n_reajustes_simulados': 200, 'n_sim_por_reajuste': 20000, 'bloque_jornadas': 4, 'semilla_bootstrap': 202628, 'semilla_simulacion_base': 202629, 'reintentos_tasa_no_finita': 0, 'segundos': 2851}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuración local de herramientas (puede contener rutas o permisos personales)
+.claude/
+*.local.json
+
+# Temporales de Office y del sistema
+~$*.docx
+~$*.xlsx
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Archivos excluidos del repositorio (ver README: cómo obtener los originales)
+annotated-Primer_avance_proyecto_LaLiga_2026_2027.pdf
+Season Files (csv)/

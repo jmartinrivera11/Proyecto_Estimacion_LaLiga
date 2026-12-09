@@ -1,0 +1,10 @@
+,0
+n_reajustes,2000
+n_reajustes_simulados,200
+n_sim_por_reajuste,20000
+bloque_jornadas,6
+semilla_bootstrap,202628
+semilla_simulacion_base,202629
+reintentos_tasa_no_finita,0
+temporada_2026_27_fija,False
+segundos,2505

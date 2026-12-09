@@ -1,0 +1,21 @@
+control,resultado,detalle
+filas_totales,2379,esperado 2379
+claves_duplicadas,0,clave = SP1|Temporada|Local|Visitante
+filas_duplicadas_completas,0,
+columnas_numericas_con_problema,0,0 = todo correcto
+FTR_incoherente,0,
+HTR_incoherente,0,
+HT_supera_FT,0,
+HST_mayor_que_HS,0,
+AST_mayor_que_AS,0,
+minutos_local_no_cuadran_FTHG,0,tras corrección B-001 y B-003
+minutos_visitante_no_cuadran_FTAG,0,tras corrección B-001 y B-003
+faltantes_en_campos_clave,0,ninguno
+faltantes_HomeGoalMin_vacio_legitimo,545,celda vacía = 0 goles del local (no es faltante)
+faltantes_AwayGoalMin_vacio_legitimo,769,celda vacía = 0 goles del visitante (no es faltante)
+fechas_invalidas,0,
+partidos_despues_de_corte_26-10-2026,0,esperado 0 en el archivo de análisis
+jornadas_historicas_con_problema,0,esperado 0
+jornadas_2026-27_con_menos_de_10,1,jornada 8 con 9 por partido pendiente Rayo-Athletic (09/12/2026)
+partidos_2026-27,99,esperado 99
+equipos_por_temporada_no_20,0,"{'2020-2021': 20, '2021-2022': 20, '2022-2023': 20, '2023-2024': 20, '2024-2025': 20, '2025-2026': 20, '2026-2027': 20}"

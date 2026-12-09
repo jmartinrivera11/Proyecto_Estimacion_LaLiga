@@ -1,0 +1,100 @@
+Jornada,Date,Local,Visitante
+8,2026-10-10,Alaves,Ath Madrid
+1,2026-08-15,Alaves,Getafe
+10,2026-10-23,Alaves,Malaga
+4,2026-09-06,Alaves,Osasuna
+6,2026-09-15,Alaves,Valencia
+3,2026-08-28,Alaves,Villarreal
+7,2026-09-19,Ath Bilbao,Alaves
+4,2026-09-05,Ath Bilbao,Ath Madrid
+5,2026-09-12,Ath Bilbao,Elche
+10,2026-10-25,Ath Bilbao,Getafe
+2,2026-08-22,Ath Bilbao,Sevilla
+10,2026-10-24,Ath Madrid,Deportivo La Coruna
+1,2026-08-19,Ath Madrid,Malaga
+6,2026-09-16,Ath Madrid,Osasuna
+7,2026-09-20,Ath Madrid,Real Madrid
+2,2026-08-23,Ath Madrid,Villarreal
+1,2026-08-27,Barcelona,Ath Bilbao
+8,2026-10-10,Barcelona,Getafe
+6,2026-09-16,Barcelona,Racing Santander
+10,2026-10-25,Barcelona,Real Madrid
+3,2026-08-31,Barcelona,Vallecano
+9,2026-10-17,Betis,Barcelona
+6,2026-09-17,Betis,Getafe
+8,2026-10-11,Betis,Osasuna
+4,2026-09-04,Betis,Real Madrid
+2,2026-08-21,Betis,Sociedad
+9,2026-10-18,Celta,Alaves
+3,2026-08-30,Celta,Ath Bilbao
+10,2026-10-25,Celta,Betis
+5,2026-09-13,Celta,Malaga
+1,2026-08-27,Celta,Osasuna
+7,2026-09-19,Celta,Racing Santander
+7,2026-09-20,Deportivo La Coruna,Betis
+1,2026-08-17,Deportivo La Coruna,Elche
+9,2026-10-16,Deportivo La Coruna,Levante
+6,2026-09-16,Deportivo La Coruna,Sevilla
+3,2026-08-30,Deportivo La Coruna,Valencia
+2,2026-08-23,Elche,Barcelona
+8,2026-10-11,Elche,Celta
+6,2026-09-15,Elche,Real Madrid
+4,2026-09-07,Elche,Sociedad
+9,2026-10-17,Espanol,Ath Madrid
+7,2026-09-18,Espanol,Elche
+1,2026-08-16,Espanol,Levante
+2,2026-08-22,Espanol,Real Madrid
+4,2026-09-06,Espanol,Sevilla
+4,2026-09-07,Getafe,Celta
+5,2026-09-13,Getafe,Deportivo La Coruna
+7,2026-09-20,Getafe,Malaga
+2,2026-08-23,Getafe,Racing Santander
+9,2026-10-19,Getafe,Vallecano
+6,2026-10-21,Levante,Ath Bilbao
+5,2026-09-13,Levante,Barcelona
+3,2026-08-29,Levante,Betis
+8,2026-10-12,Levante,Sevilla
+2,2026-08-24,Malaga,Deportivo La Coruna
+8,2026-10-09,Malaga,Espanol
+4,2026-09-06,Malaga,Levante
+9,2026-10-18,Malaga,Sociedad
+6,2026-09-17,Malaga,Villarreal
+5,2026-09-12,Osasuna,Espanol
+3,2026-08-31,Osasuna,Getafe
+2,2026-08-24,Osasuna,Levante
+9,2026-10-18,Osasuna,Racing Santander
+7,2026-09-19,Osasuna,Vallecano
+5,2026-09-12,Racing Santander,Alaves
+3,2026-08-28,Racing Santander,Elche
+10,2026-10-24,Racing Santander,Espanol
+8,2026-10-11,Racing Santander,Valencia
+1,2026-08-16,Racing Santander,Villarreal
+3,2026-08-30,Real Madrid,Malaga
+9,2026-10-18,Real Madrid,Sevilla
+1,2026-08-26,Real Madrid,Sociedad
+5,2026-09-12,Real Madrid,Vallecano
+8,2026-10-10,Real Madrid,Villarreal
+3,2026-08-29,Sevilla,Ath Madrid
+7,2026-09-19,Sevilla,Barcelona
+10,2026-10-26,Sevilla,Osasuna
+5,2026-09-11,Sevilla,Valencia
+1,2026-08-15,Sevilla,Vallecano
+5,2026-09-13,Sociedad,Ath Madrid
+6,2026-09-03,Sociedad,Celta
+8,2026-10-11,Sociedad,Deportivo La Coruna
+3,2026-08-29,Sociedad,Espanol
+10,2026-10-25,Sociedad,Levante
+9,2026-10-17,Valencia,Ath Bilbao
+4,2026-09-06,Valencia,Barcelona
+1,2026-08-25,Valencia,Betis
+2,2026-08-22,Valencia,Celta
+7,2026-09-20,Valencia,Sociedad
+10,2026-10-24,Valencia,Villarreal
+2,2026-08-20,Vallecano,Alaves
+10,2026-10-24,Vallecano,Elche
+6,2026-09-15,Vallecano,Espanol
+4,2026-09-05,Vallecano,Racing Santander
+5,2026-09-14,Villarreal,Betis
+4,2026-09-05,Villarreal,Deportivo La Coruna
+9,2026-10-17,Villarreal,Elche
+7,2026-09-20,Villarreal,Levante

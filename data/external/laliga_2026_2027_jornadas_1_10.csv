@@ -1,0 +1,101 @@
+﻿Jornada,Local,Resultado,Goles_Local,Goles_Visitante,Visitante,Fecha,Estado
+1,Deportivo Alavés,3 - 0,3,0,Getafe CF,2026-08-15,Finalizado
+1,Sevilla FC,2 - 1,2,1,Rayo Vallecano,2026-08-15,Finalizado
+1,Racing de Santander,2 - 2,2,2,Villarreal CF,2026-08-16,Finalizado
+1,RCD Espanyol,3 - 0,3,0,Levante UD,2026-08-16,Finalizado
+1,Deportivo de La Coruña,1 - 1,1,1,Elche CF,2026-08-17,Finalizado
+1,Atlético de Madrid,2 - 0,2,0,Málaga CF,2026-08-19,Finalizado
+1,Valencia CF,0 - 1,0,1,Real Betis,2026-08-25,Finalizado
+1,Real Madrid,4 - 1,4,1,Real Sociedad,2026-08-26,Finalizado
+1,Celta de Vigo,1 - 2,1,2,CA Osasuna,2026-08-27,Finalizado
+1,FC Barcelona,2 - 0,2,0,Athletic Club,2026-08-27,Finalizado
+2,Rayo Vallecano,1 - 1,1,1,Deportivo Alavés,2026-08-20,Finalizado
+2,Real Betis,1 - 0,1,0,Real Sociedad,2026-08-21,Finalizado
+2,Athletic Club,1 - 3,1,3,Sevilla FC,2026-08-22,Finalizado
+2,Valencia CF,0 - 0,0,0,Celta de Vigo,2026-08-22,Finalizado
+2,RCD Espanyol,1 - 2,1,2,Real Madrid,2026-08-22,Finalizado
+2,Atlético de Madrid,2 - 2,2,2,Villarreal CF,2026-08-23,Finalizado
+2,Getafe CF,1 - 0,1,0,Racing de Santander,2026-08-23,Finalizado
+2,Elche CF,0 - 5,0,5,FC Barcelona,2026-08-23,Finalizado
+2,CA Osasuna,0 - 0,0,0,Levante UD,2026-08-24,Finalizado
+2,Málaga CF,1 - 1,1,1,Deportivo de La Coruña,2026-08-24,Finalizado
+3,Racing de Santander,3 - 2,3,2,Elche CF,2026-08-28,Finalizado
+3,Deportivo Alavés,1 - 0,1,0,Villarreal CF,2026-08-28,Finalizado
+3,Levante UD,5 - 2,5,2,Real Betis,2026-08-29,Finalizado
+3,Real Sociedad,2 - 1,2,1,RCD Espanyol,2026-08-29,Finalizado
+3,Sevilla FC,1 - 3,1,3,Atlético de Madrid,2026-08-29,Finalizado
+3,Real Madrid,4 - 0,4,0,Málaga CF,2026-08-30,Finalizado
+3,Deportivo de La Coruña,3 - 1,3,1,Valencia CF,2026-08-30,Finalizado
+3,Celta de Vigo,0 - 2,0,2,Athletic Club,2026-08-30,Finalizado
+3,CA Osasuna,1 - 0,1,0,Getafe CF,2026-08-31,Finalizado
+3,FC Barcelona,5 - 2,5,2,Rayo Vallecano,2026-08-31,Finalizado
+4,Real Betis,1 - 0,1,0,Real Madrid,2026-09-04,Finalizado
+4,Athletic Club,3 - 0,3,0,Atlético de Madrid,2026-09-05,Finalizado
+4,Rayo Vallecano,3 - 2,3,2,Racing de Santander,2026-09-05,Finalizado
+4,Villarreal CF,2 - 3,2,3,Deportivo de La Coruña,2026-09-05,Finalizado
+4,Valencia CF,0 - 5,0,5,FC Barcelona,2026-09-06,Finalizado
+4,Deportivo Alavés,5 - 2,5,2,CA Osasuna,2026-09-06,Finalizado
+4,Málaga CF,0 - 0,0,0,Levante UD,2026-09-06,Finalizado
+4,RCD Espanyol,1 - 1,1,1,Sevilla FC,2026-09-06,Finalizado
+4,Getafe CF,1 - 1,1,1,Celta de Vigo,2026-09-07,Finalizado
+4,Elche CF,2 - 3,2,3,Real Sociedad,2026-09-07,Finalizado
+5,Sevilla FC,1 - 0,1,0,Valencia CF,2026-09-11,Finalizado
+5,Racing de Santander,2 - 1,2,1,Deportivo Alavés,2026-09-12,Finalizado
+5,CA Osasuna,0 - 2,0,2,RCD Espanyol,2026-09-12,Finalizado
+5,Athletic Club,1 - 1,1,1,Elche CF,2026-09-12,Finalizado
+5,Real Madrid,4 - 1,4,1,Rayo Vallecano,2026-09-12,Finalizado
+5,Celta de Vigo,1 - 1,1,1,Málaga CF,2026-09-13,Finalizado
+5,Levante UD,2 - 4,2,4,FC Barcelona,2026-09-13,Finalizado
+5,Getafe CF,1 - 1,1,1,Deportivo de La Coruña,2026-09-13,Finalizado
+5,Real Sociedad,0 - 3,0,3,Atlético de Madrid,2026-09-13,Finalizado
+5,Villarreal CF,1 - 2,1,2,Real Betis,2026-09-14,Finalizado
+6,Real Sociedad,0 - 0,0,0,Celta de Vigo,2026-09-03,Finalizado
+6,Rayo Vallecano,2 - 1,2,1,RCD Espanyol,2026-09-15,Finalizado
+6,Deportivo Alavés,0 - 1,0,1,Valencia CF,2026-09-15,Finalizado
+6,Elche CF,2 - 3,2,3,Real Madrid,2026-09-15,Finalizado
+6,Atlético de Madrid,4 - 0,4,0,CA Osasuna,2026-09-16,Finalizado
+6,Deportivo de La Coruña,0 - 1,0,1,Sevilla FC,2026-09-16,Finalizado
+6,FC Barcelona,7 - 2,7,2,Racing de Santander,2026-09-16,Finalizado
+6,Real Betis,1 - 0,1,0,Getafe CF,2026-09-17,Finalizado
+6,Málaga CF,1 - 3,1,3,Villarreal CF,2026-09-17,Finalizado
+6,Levante UD,3 - 1,3,1,Athletic Club,2026-10-21,Finalizado
+7,RCD Espanyol,1 - 3,1,3,Elche CF,2026-09-18,Finalizado
+7,CA Osasuna,1 - 1,1,1,Rayo Vallecano,2026-09-19,Finalizado
+7,Athletic Club,0 - 0,0,0,Deportivo Alavés,2026-09-19,Finalizado
+7,Celta de Vigo,5 - 0,5,0,Racing de Santander,2026-09-19,Finalizado
+7,Sevilla FC,1 - 3,1,3,FC Barcelona,2026-09-19,Finalizado
+7,Getafe CF,1 - 0,1,0,Málaga CF,2026-09-20,Finalizado
+7,Atlético de Madrid,2 - 1,2,1,Real Madrid,2026-09-20,Finalizado
+7,Deportivo de La Coruña,1 - 1,1,1,Real Betis,2026-09-20,Finalizado
+7,Villarreal CF,3 - 1,3,1,Levante UD,2026-09-20,Finalizado
+7,Valencia CF,2 - 3,2,3,Real Sociedad,2026-09-20,Finalizado
+8,Málaga CF,1 - 1,1,1,RCD Espanyol,2026-10-09,Finalizado
+8,Deportivo Alavés,1 - 2,1,2,Atlético de Madrid,2026-10-10,Finalizado
+8,FC Barcelona,3 - 0,3,0,Getafe CF,2026-10-10,Finalizado
+8,Real Madrid,1 - 0,1,0,Villarreal CF,2026-10-10,Finalizado
+8,Elche CF,0 - 0,0,0,Celta de Vigo,2026-10-11,Finalizado
+8,Real Sociedad,3 - 2,3,2,Deportivo de La Coruña,2026-10-11,Finalizado
+8,Real Betis,5 - 2,5,2,CA Osasuna,2026-10-11,Finalizado
+8,Racing de Santander,2 - 2,2,2,Valencia CF,2026-10-11,Finalizado
+8,Levante UD,3 - 3,3,3,Sevilla FC,2026-10-12,Finalizado
+8,Rayo Vallecano,Pendiente,,,Athletic Club,2026-12-09,Pendiente
+9,Deportivo de La Coruña,1 - 1,1,1,Levante UD,2026-10-16,Finalizado
+9,RCD Espanyol,0 - 1,0,1,Atlético de Madrid,2026-10-17,Finalizado
+9,Villarreal CF,0 - 0,0,0,Elche CF,2026-10-17,Finalizado
+9,Real Betis,2 - 5,2,5,FC Barcelona,2026-10-17,Finalizado
+9,Valencia CF,0 - 0,0,0,Athletic Club,2026-10-17,Finalizado
+9,CA Osasuna,2 - 0,2,0,Racing de Santander,2026-10-18,Finalizado
+9,Celta de Vigo,2 - 1,2,1,Deportivo Alavés,2026-10-18,Finalizado
+9,Málaga CF,2 - 5,2,5,Real Sociedad,2026-10-18,Finalizado
+9,Real Madrid,4 - 1,4,1,Sevilla FC,2026-10-18,Finalizado
+9,Getafe CF,1 - 1,1,1,Rayo Vallecano,2026-10-19,Finalizado
+10,Deportivo Alavés,1 - 1,1,1,Málaga CF,2026-10-23,Finalizado
+10,Rayo Vallecano,0 - 3,0,3,Elche CF,2026-10-24,Finalizado
+10,Racing de Santander,2 - 1,2,1,RCD Espanyol,2026-10-24,Finalizado
+10,Valencia CF,1 - 2,1,2,Villarreal CF,2026-10-24,Finalizado
+10,Atlético de Madrid,1 - 0,1,0,Deportivo de La Coruña,2026-10-24,Finalizado
+10,Athletic Club,4 - 0,4,0,Getafe CF,2026-10-25,Finalizado
+10,Celta de Vigo,0 - 0,0,0,Real Betis,2026-10-25,Finalizado
+10,Real Sociedad,2 - 1,2,1,Levante UD,2026-10-25,Finalizado
+10,FC Barcelona,1 - 2,1,2,Real Madrid,2026-10-25,Finalizado
+10,Sevilla FC,2 - 0,2,0,CA Osasuna,2026-10-26,Finalizado
