@@ -10,7 +10,7 @@ Estima la probabilidad de que cada equipo de Primera División gane la temporada
 
 | Carpeta | Qué contiene |
 |---|---|
-| `Season Files (csv)/` | Archivos originales de Football-Data. **No se incluyen en el repositorio**; ver abajo |
+| `Season Files (csv)/` | Archivos originales de Football-Data, sin modificar |
 | `data/` | Copias normalizadas e integradas (`data/interim/`) y calendario oficial (`data/external/`) |
 | `src/` | Código: depuración, modelo, validación, diagnóstico, simulación, sensibilidades y análisis descriptivo |
 | `notebooks/` | Cuadernos de Jupyter que reproducen cada etapa a partir de las salidas |
@@ -21,9 +21,9 @@ Estima la probabilidad de que cada equipo de Primera División gane la temporada
 
 ## Archivos originales
 
-Los CSV originales (`Season Files (csv)/`) no están en el repositorio. Para reproducir el cuaderno `notebooks/depuracion_datos.ipynb`, que calcula sus sumas SHA-256, descargue los archivos de Football-Data (https://www.football-data.co.uk/spainm.php) y colóquelos en una carpeta `Season Files (csv)/` en la raíz, con los nombres `SP1-season-20-21.csv` a `SP1-season-26-27.csv`. El resto del análisis usa las copias de `data/interim/` y no necesita los originales.
+Los CSV originales de Football-Data están en `Season Files (csv)/`, sin modificar. Su fuente es https://www.football-data.co.uk/spainm.php. El cuaderno `notebooks/depuracion_datos.ipynb` los usa para calcular sus sumas SHA-256. El resto del análisis usa las copias de `data/interim/`.
 
-El PDF de la consigna del curso tampoco se incluye.
+El PDF de la consigna del curso no se incluye.
 
 ## Requisitos
 
