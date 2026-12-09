@@ -327,3 +327,10 @@ Procedimiento según el informe (sección "Preparación y depuración", puntos 1
 - **Revisión:** se corrigieron cinco frases imprecisas antes de generar el Word.
 - **Cambios frente al avance original:** el informe ya no es "primer avance": incluye probabilidades, sensibilidades y límites, porque es el análisis completo que el avance anunciaba. La fecha de redacción es 8 de diciembre de 2026, como pidió el usuario ignorar la fecha de entrega.
 - **Estado:** REDACTADO. Pendiente revisión humana del equipo antes de entregar.
+
+## B-033 · Limpieza de archivos (sin cambios a los datos)
+- **Eliminados:** los logs de avance de las corridas (`outputs/*_log.txt`: bootstrap, bootstrap bloque 2 y 6, diagnóstico de bootstrap, descriptivo y pretemporada). Su contenido está en las tablas y en las entradas B-021 a B-028.
+- **Eliminado:** `data/interim/jornadas_26_27_asignadas.csv`. Ningún script ni cuaderno lo leía. La columna Jornada ya está en la copia de trabajo de 2026-27 (B-004).
+- **Eliminado:** `docs/estructura.md`. Estaba desactualizado (no listaba los scripts nuevos ni los cuadernos de sensibilidad). La tabla de contenido del README cubre su función, y sus reglas ya están en el encabezado de esta bitácora.
+- **Referencias antiguas:** las entradas anteriores mencionan los logs eliminados. Se dejan tal cual, por ser registro histórico.
+- **Estado:** REGISTRADO. Pendiente de commit y push, si se pide.

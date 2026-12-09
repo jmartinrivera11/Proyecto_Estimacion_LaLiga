@@ -6,8 +6,7 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Configuración local de herramientas (puede contener rutas o permisos personales)
-.claude/
+# Ajustes locales (pueden contener rutas o permisos personales)
 *.local.json
 
 # Temporales de Office y del sistema
