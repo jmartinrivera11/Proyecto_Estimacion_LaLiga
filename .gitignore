@@ -6,7 +6,7 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Ajustes locales (pueden contener rutas o permisos personales)
+# Ajustes locales
 *.local.json
 
 # Temporales de Office y del sistema
@@ -20,5 +20,5 @@ desktop.ini
 *.tmp
 *.bak
 
-# Archivos excluidos del repositorio (ver README: cómo obtener los originales)
+# Archivos excluidos del repositorio
 annotated-Primer_avance_proyecto_LaLiga_2026_2027.pdf
